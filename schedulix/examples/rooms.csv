@@ -1,0 +1,4 @@
+id,capacity,type,available
+R101,60,lecture,
+R102,40,lecture,D1P1|D1P2|D1P3|D1P4
+LAB1,40,lab,

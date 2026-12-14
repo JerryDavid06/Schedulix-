@@ -1,0 +1,5 @@
+course_id,activity_id,course_name,batch_id,faculty_id,class_size,duration,sessions,room_type
+CS101,CS101-LEC,Algorithms,B1,F1,32,50,2,lecture
+CS101,CS101-LAB,Algorithms Lab,B1,F2,32,100,1,lab
+CS102,CS102-LEC,Databases,B1,F3,32,50,2,lecture
+CS104,CS104-LEC,Operating Systems,B2,F1,26,50,2,lecture

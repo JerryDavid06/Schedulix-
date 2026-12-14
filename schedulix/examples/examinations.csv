@@ -1,0 +1,9 @@
+course_id,course_name,student_id,duration
+CS101,Algorithms,S001,90
+CS101,Algorithms,S002,90
+CS102,Databases,S002,90
+CS102,Databases,S003,90
+CS103,Networks,S003,90
+CS103,Networks,S004,90
+CS104,Operating Systems,S001,90
+CS104,Operating Systems,S004,90

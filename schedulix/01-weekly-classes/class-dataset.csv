@@ -1,0 +1,73 @@
+course_id,activity_id,course_name,batch_id,faculty_id,class_size,duration,sessions,weekly_minutes,room_type
+CSE301,CSE301-CSE-S3-A,Data Structures,CSE-S3-A,F-CSE-01,62,55,3,165,lecture
+CSE302,CSE302-CSE-S3-A,Object-Oriented Programming,CSE-S3-A,F-CSE-02,62,55,3,165,lecture
+CSE303,CSE303-CSE-S3-A,Digital Logic Design,CSE-S3-A,F-CSE-03,62,55,3,165,lecture
+CSE304,CSE304-CSE-S3-A,Discrete Mathematics,CSE-S3-A,F-CSE-04,62,55,3,165,lecture
+CSE305,CSE305-CSE-S3-A,Programming Lab,CSE-S3-A,F-CSE-05,62,100,1,100,computing-lab
+ENG390,ENG390-CSE-S3-A,Engineering Mathematics III,CSE-S3-A,F-COM-01,62,55,2,110,lecture
+CSE501,CSE501-CSE-S5-A,Design and Analysis of Algorithms,CSE-S5-A,F-CSE-03,60,55,3,165,lecture
+CSE502,CSE502-CSE-S5-A,Database Management Systems,CSE-S5-A,F-CSE-04,60,55,3,165,lecture
+CSE503,CSE503-CSE-S5-A,Computer Networks,CSE-S5-A,F-CSE-05,60,55,3,165,lecture
+CSE504,CSE504-CSE-S5-A,Operating Systems,CSE-S5-A,F-CSE-06,60,55,3,165,lecture
+CSE505,CSE505-CSE-S5-A,Systems and Networks Lab,CSE-S5-A,F-CSE-07,60,100,1,100,computing-lab
+ENG590,ENG590-CSE-S5-A,Professional Ethics and IPR,CSE-S5-A,F-COM-03,60,55,2,110,lecture
+CSE701,CSE701-CSE-S7-A,Machine Learning,CSE-S7-A,F-CSE-05,55,55,3,165,lecture
+CSE702,CSE702-CSE-S7-A,Cloud Computing,CSE-S7-A,F-CSE-06,55,55,3,165,lecture
+CSE703,CSE703-CSE-S7-A,Cybersecurity,CSE-S7-A,F-CSE-07,55,55,3,165,lecture
+CSE704,CSE704-CSE-S7-A,Distributed Systems,CSE-S7-A,F-CSE-08,55,55,3,165,lecture
+CSE705,CSE705-CSE-S7-A,Applied Computing Lab,CSE-S7-A,F-CSE-01,55,100,1,100,computing-lab
+ENG790,ENG790-CSE-S7-A,Engineering Economics and Management,CSE-S7-A,F-COM-05,55,55,2,110,lecture
+ECE301,ECE301-ECE-S3-A,Circuit Theory,ECE-S3-A,F-ECE-01,60,55,3,165,lecture
+ECE302,ECE302-ECE-S3-A,Electronic Devices,ECE-S3-A,F-ECE-02,60,55,3,165,lecture
+ECE303,ECE303-ECE-S3-A,Digital System Design,ECE-S3-A,F-ECE-03,60,55,3,165,lecture
+ECE304,ECE304-ECE-S3-A,Signals and Systems,ECE-S3-A,F-ECE-04,60,55,3,165,lecture
+ECE305,ECE305-ECE-S3-A,Electronics Lab,ECE-S3-A,F-ECE-05,60,100,1,100,electronics-lab
+ENG390,ENG390-ECE-S3-A,Engineering Mathematics III,ECE-S3-A,F-COM-02,60,55,2,110,lecture
+ECE501,ECE501-ECE-S5-A,Microprocessors and Microcontrollers,ECE-S5-A,F-ECE-03,57,55,3,165,lecture
+ECE502,ECE502-ECE-S5-A,Digital Signal Processing,ECE-S5-A,F-ECE-04,57,55,3,165,lecture
+ECE503,ECE503-ECE-S5-A,Analog Communication,ECE-S5-A,F-ECE-05,57,55,3,165,lecture
+ECE504,ECE504-ECE-S5-A,Control Systems,ECE-S5-A,F-ECE-06,57,55,3,165,lecture
+ECE505,ECE505-ECE-S5-A,Embedded Systems Lab,ECE-S5-A,F-ECE-07,57,100,1,100,electronics-lab
+ENG590,ENG590-ECE-S5-A,Professional Ethics and IPR,ECE-S5-A,F-COM-04,57,55,2,110,lecture
+ECE701,ECE701-ECE-S7-A,Wireless Communication,ECE-S7-A,F-ECE-05,54,55,3,165,lecture
+ECE702,ECE702-ECE-S7-A,VLSI Design,ECE-S7-A,F-ECE-06,54,55,3,165,lecture
+ECE703,ECE703-ECE-S7-A,Embedded Linux,ECE-S7-A,F-ECE-07,54,55,3,165,lecture
+ECE704,ECE704-ECE-S7-A,Antenna and Wave Propagation,ECE-S7-A,F-ECE-08,54,55,3,165,lecture
+ECE705,ECE705-ECE-S7-A,VLSI and RF Lab,ECE-S7-A,F-ECE-01,54,100,1,100,electronics-lab
+ENG790,ENG790-ECE-S7-A,Engineering Economics and Management,ECE-S7-A,F-COM-06,54,55,2,110,lecture
+ME301,ME301-ME-S3-A,Engineering Thermodynamics,ME-S3-A,F-ME-01,58,55,3,165,lecture
+ME302,ME302-ME-S3-A,Strength of Materials,ME-S3-A,F-ME-02,58,55,3,165,lecture
+ME303,ME303-ME-S3-A,Manufacturing Processes,ME-S3-A,F-ME-03,58,55,3,165,lecture
+ME304,ME304-ME-S3-A,Engineering Mechanics,ME-S3-A,F-ME-04,58,55,3,165,lecture
+ME305,ME305-ME-S3-A,Manufacturing Workshop,ME-S3-A,F-ME-05,58,100,1,100,mechanical-lab
+ENG390,ENG390-ME-S3-A,Engineering Mathematics III,ME-S3-A,F-COM-01,58,55,2,110,lecture
+ME501,ME501-ME-S5-A,Fluid Mechanics,ME-S5-A,F-ME-03,55,55,3,165,lecture
+ME502,ME502-ME-S5-A,Dynamics of Machines,ME-S5-A,F-ME-04,55,55,3,165,lecture
+ME503,ME503-ME-S5-A,Machine Design,ME-S5-A,F-ME-05,55,55,3,165,lecture
+ME504,ME504-ME-S5-A,Heat Transfer,ME-S5-A,F-ME-06,55,55,3,165,lecture
+ME505,ME505-ME-S5-A,Thermal Engineering Lab,ME-S5-A,F-ME-07,55,100,1,100,mechanical-lab
+ENG590,ENG590-ME-S5-A,Professional Ethics and IPR,ME-S5-A,F-COM-03,55,55,2,110,lecture
+ME701,ME701-ME-S7-A,CAD and CAM,ME-S7-A,F-ME-05,52,55,3,165,lecture
+ME702,ME702-ME-S7-A,Industrial Robotics,ME-S7-A,F-ME-06,52,55,3,165,lecture
+ME703,ME703-ME-S7-A,Automobile Engineering,ME-S7-A,F-ME-07,52,55,3,165,lecture
+ME704,ME704-ME-S7-A,Operations Research,ME-S7-A,F-ME-08,52,55,3,165,lecture
+ME705,ME705-ME-S7-A,Automation and CAD Lab,ME-S7-A,F-ME-01,52,100,1,100,mechanical-lab
+ENG790,ENG790-ME-S7-A,Engineering Economics and Management,ME-S7-A,F-COM-05,52,55,2,110,lecture
+CIV301,CIV301-CIV-S3-A,Construction Materials,CIV-S3-A,F-CIV-01,59,55,3,165,lecture
+CIV302,CIV302-CIV-S3-A,Engineering Surveying,CIV-S3-A,F-CIV-02,59,55,3,165,lecture
+CIV303,CIV303-CIV-S3-A,Structural Mechanics,CIV-S3-A,F-CIV-03,59,55,3,165,lecture
+CIV304,CIV304-CIV-S3-A,Engineering Geology,CIV-S3-A,F-CIV-04,59,55,3,165,lecture
+CIV305,CIV305-CIV-S3-A,Surveying Field Lab,CIV-S3-A,F-CIV-05,59,100,1,100,civil-lab
+ENG390,ENG390-CIV-S3-A,Engineering Mathematics III,CIV-S3-A,F-COM-02,59,55,2,110,lecture
+CIV501,CIV501-CIV-S5-A,Structural Analysis,CIV-S5-A,F-CIV-03,56,55,3,165,lecture
+CIV502,CIV502-CIV-S5-A,Geotechnical Engineering,CIV-S5-A,F-CIV-04,56,55,3,165,lecture
+CIV503,CIV503-CIV-S5-A,Hydraulic Engineering,CIV-S5-A,F-CIV-05,56,55,3,165,lecture
+CIV504,CIV504-CIV-S5-A,Transportation Engineering,CIV-S5-A,F-CIV-06,56,55,3,165,lecture
+CIV505,CIV505-CIV-S5-A,Geotechnical Lab,CIV-S5-A,F-CIV-07,56,100,1,100,civil-lab
+ENG590,ENG590-CIV-S5-A,Professional Ethics and IPR,CIV-S5-A,F-COM-04,56,55,2,110,lecture
+CIV701,CIV701-CIV-S7-A,Reinforced Concrete Design,CIV-S7-A,F-CIV-05,53,55,3,165,lecture
+CIV702,CIV702-CIV-S7-A,Environmental Engineering,CIV-S7-A,F-CIV-06,53,55,3,165,lecture
+CIV703,CIV703-CIV-S7-A,Construction Management,CIV-S7-A,F-CIV-07,53,55,3,165,lecture
+CIV704,CIV704-CIV-S7-A,Water Resources Engineering,CIV-S7-A,F-CIV-08,53,55,3,165,lecture
+CIV705,CIV705-CIV-S7-A,Concrete and Water Lab,CIV-S7-A,F-CIV-01,53,100,1,100,civil-lab
+ENG790,ENG790-CIV-S7-A,Engineering Economics and Management,CIV-S7-A,F-COM-06,53,55,2,110,lecture
